@@ -20,7 +20,7 @@ The mandatory files for a valid XLSX file are:
 * **core.xml** (in folder \docProps): This file defines document specific meta-data like keywords, creator or creation date/time. This file defines application specific meta-data. This file is only mandatory if meta-data is used.
 
 # Link between NanoXLSX and the OOXML standard
-NanoXLSX uses the nomenclature of OOXML (most times) and defines classes based on the entities of OOXML. Since NanoXLSX is derived from PicoXLSX, most classes handle writing functionalities and follow the OOXML specs. The classes for the handling of file generation do not follow the nomenclature since they are nor specified by OOXML and can be seen as helper classes to retrieve XLSX data.<br>
+NanoXLSX uses the nomenclature of OOXML (most times) and defines classes based on the entities of OOXML. Since NanoXLSX is derived from PicoXLSX, most classes handle writing functionalities and follow the OOXML specs. The classes for the handling of file generation do not follow the nomenclature since they are not specified by OOXML and can be seen as helper classes to retrieve XLSX data.<br>
 Defined classes are:
 * **Cell**: Class representing a cell of a worksheet
 * **Cell.Address**: Class representing a cell address (e.g. "A20")
