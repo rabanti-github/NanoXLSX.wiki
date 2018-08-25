@@ -11,7 +11,7 @@ NanoXLSX is a small .NET library written in C#, to create and read Microsoft Exc
  
 See the **[Change Log](https://github.com/rabanti-github/NanoXLSX/blob/master/Changelog.md)** for recent updates.
 
-**Note: The scope of reader functionality may change with future versions. This library is directly derived from [NanoXLSX4j](https://github.com/rabanti-github/NanoXLSX4j) and the available releasees are currently in beta state.**
+**Note: The scope of reader functionality may change with future versions. This library is directly derived from [NanoXLSX4j](https://github.com/rabanti-github/NanoXLSX4j) and the available releases are currently in beta state.**
 
 
 # Requirements
@@ -74,6 +74,6 @@ Place all .CS files from the NanoXLSX source folder and its sub-folders into you
 See the full **API-Documentation** at: [https://rabanti-github.github.io/NanoXLSX/](https://rabanti-github.github.io/NanoXLSX/).
 
 
-The [Demo project](https://github.com/rabanti-github/NanoXLSX/tree/master/Demo) contains 14 simple use cases. You can find also the full documentation in the [Documentation-Folder](https://github.com/rabanti-github/NanoXLSX/tree/master/docs) (html files or single chm file) or as C# documentation in the particular .CS files.
+The [Demo project](https://github.com/rabanti-github/NanoXLSX/tree/master/Demo) contains several simple use cases. You can find also the full documentation in the [Documentation-Folder](https://github.com/rabanti-github/NanoXLSX/tree/master/docs) (html files or single chm file) or as C# documentation in the particular .CS files.
 
 See also: [Getting started in the Wiki](https://github.com/rabanti-github/NanoXLSX/wiki/Getting-started)
