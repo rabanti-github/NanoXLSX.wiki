@@ -27,11 +27,12 @@
 
 **Q:** Can cells be formatted, when writing files?<br>
 **A:** Yes. Styling is supported and basic styles like bold text, cell borders, text alignment, number formats and background colors are easy to call (BasicStyles class). However, there is a big variety of style combinations. It may be rather complicated to define very specific styles, like custom fonts in combination with gridlines, background colors and text alignment. Appending style information (.Append(...)) can help to manage complex styles easier.<br>
+
 **Q:** Can cells formats be retrieved when reading files?<br>
-**A:** No. Currently, all style information is neglected when reading Excel files<br>
+**A:** Only very limited at the moment. The only style information which is gathered is the number format, as well as custom number formats. The number format is necessary to determine whether a number is a date or time. All other styling parts like borders, fonts or fills are neglected when reading Excel files<br>
 
 **Q:** Is it possible to read diagrams or encrypted Excel files with NanoXLSX?<br>
-**A:** No, the encryption and decryption of entire Excel files is not supported yes. Furthermore, other Data than plain cell values and formulas are not supported.
+**A:** No, the encryption and decryption of entire Excel files is not supported yet. Furthermore, other Data than plain cell values and formulas are not supported.
 
 **Q:** Are Unicode characters supported as cell value, when writing Excel files?<br>
 **A:** Yes, the library supports UTF-8 and was tested with Japanese and Chinese characters, as well as special characters from German and French. Reading of UTF-8 should be also no problem.<br>
