@@ -22,3 +22,4 @@
 - Cell.Range(startColumn, startRow, endColumn, endRow))
 - Workbooks.Add("name") which return a new workbook
 - Worksheets.Exists(string WorksheetName)
+- Convenience function for freezing the first roe/column/both
