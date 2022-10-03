@@ -15,6 +15,8 @@
 ### Core
 - Replacement of number and string values in style components to enums according to specs
 - Cell inline formatting
+- Conditional formatting
+- Data validation (on cells)
 ### Formulas
 - Introduction of a formula extension (package) adapted to the AddFormula function
 
