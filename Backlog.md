@@ -20,7 +20,7 @@
 ### Formulas
 - Introduction of a formula extension (package) adapted to the AddFormula function
 
-## Optional / Requsts
+## Optional / Requests
 - Cell.Range(startColumn, startRow, endColumn, endRow))
 - Workbooks.Add("name") which return a new workbook
 - Worksheets.Exists(string WorksheetName)
