@@ -12,13 +12,20 @@
 
 # V3.x
 ## Mandatory
-### Core
+### Core / Shared
 - Replacement of number and string values in style components to enums according to specs
+- Data validation (on cells)
+
+### Modules
+#### Formulas
+- Introduction of a formula extension (package) adapted to the AddFormula function
+
+#### Formatting
 - Cell inline formatting
 - Conditional formatting
-- Data validation (on cells)
-### Formulas
-- Introduction of a formula extension (package) adapted to the AddFormula function
+
+#### Misc
+- Support for Workbook streaming (large files) &rarr; https://github.com/rabanti-github/NanoXLSX/issues/38 ([PoC by mla-alm](https://github.com/mla-alm/NanoXLSX/tree/mla-alm/stream))  
 
 ## Optional / Requests
 - Cell.Range(startColumn, startRow, endColumn, endRow))
