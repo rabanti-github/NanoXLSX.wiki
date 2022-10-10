@@ -13,16 +13,21 @@
 # V3.x
 ## Mandatory
 ### Core / Shared
-- Replacement of number and string values in style components to enums according to specs
 - Data validation (on cells)
 
 ### Modules
 #### Formulas
-- Introduction of a formula extension (package) adapted to the AddFormula function
+- Remove BasicFormulas from monolith*, and... 
+- Introduction of a formula extension (essentials package) adapted to the AddFormula function with all known Excel formulas &rarr; Should solve: https://github.com/rabanti-github/NanoXLSX/issues/27
 
 #### Formatting
 - Cell inline formatting
 - Conditional formatting
+
+#### Styles
+- Replacement of number and string values in style components to enums according to specs
+- Relocate basic styles from monolith* to styling module (essentials package)
+- Introduce Theming (reference to color theme f.e.) &rarr; should probably use an injection function to add XML documents by a module (injection from plug-in module to XlsxWriter in Core package)
 
 #### Misc
 - Support for Workbook streaming (large files) &rarr; https://github.com/rabanti-github/NanoXLSX/issues/38 ([PoC by mla-alm](https://github.com/mla-alm/NanoXLSX/tree/mla-alm/stream))  
@@ -33,3 +38,6 @@
 - Worksheets.Exists(string WorksheetName)
 - Convenience function for freezing the first row/column/both
 - Flag to disable or enable setting the current cell address when using AddCell()
+
+# Legend
+`* The current v2.x library is meant as 'Monolith'`
