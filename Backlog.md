@@ -23,6 +23,7 @@
 #### Formatting
 - Cell inline formatting
 - Conditional formatting
+- Introduction of a format builder extension, that covers all possible formatting values (e.g. Asian date/time formats or currencies)
 
 #### Styles
 - Replacement of number and string values in style components to enums according to specs
