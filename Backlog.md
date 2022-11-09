@@ -38,7 +38,7 @@
 - Workbooks.Add("name") which return a new workbook
 - Worksheets.Exists(string WorksheetName)
 - Convenience function for freezing the first row/column/both
-- Flag to disable or enable setting the current cell address when using AddCell()
+- Flag to disable or enable setting the current cell address when using AddCell() --> Currently AddCell() triggers the "cursor" to the next cell in the active cell direction
 
 # Legend
 `* The current v2.x library is meant as 'Monolith'`
