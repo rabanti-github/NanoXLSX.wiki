@@ -20,8 +20,9 @@
 - Remove BasicFormulas from monolith*, and... 
 - Introduction of a formula extension (essentials package) adapted to the AddFormula function with all known Excel formulas &rarr; Should solve: https://github.com/rabanti-github/NanoXLSX/issues/27
 
-#### Formatting
+#### Formatting & Data
 - Cell inline formatting
+- Data validation
 - Conditional formatting
 - Introduction of a format builder extension, that covers all possible formatting values (e.g. Asian date/time formats or currencies)
 
