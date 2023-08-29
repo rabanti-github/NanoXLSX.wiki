@@ -41,6 +41,7 @@
 - Convenience function for freezing the first row/column/both
 - Flag to disable or enable setting the current cell address when using AddCell() --> Currently AddCell() triggers the "cursor" to the next cell in the active cell direction
 - Cell comments
+- Cell auto-fit function (for column width and row height)
 
 # Legend
 `* The current v2.x library is meant as 'Monolith'`
