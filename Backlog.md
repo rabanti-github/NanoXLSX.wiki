@@ -5,7 +5,7 @@
 - Definition of plugin structure (preparation of  modularization)
 
 ## Optional
-- Migration from Sandcastle to Doxygen or similar, to enable GitHub Actions for documentation generation
+- <strike>Migration from Sandcastle to Doxygen or similar, to enable GitHub Actions for documentation generation</strike> (solved by a GitHub Action)
 - Automatization of release process by GitHub Actions
   * Compilation and deployment of release
   * Deployment of NuGet package
@@ -42,6 +42,7 @@
 - Flag to disable or enable setting the current cell address when using AddCell() --> Currently AddCell() triggers the "cursor" to the next cell in the active cell direction
 - Cell comments
 - Cell auto-fit function (for column width and row height)
+- Worksheet Tab color
 
 # Legend
 `* The current v2.x library is meant as 'Monolith'`
