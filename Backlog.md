@@ -43,6 +43,7 @@
 - Cell comments
 - Cell auto-fit function (for column width and row height)
 - Worksheet Tab color
+- RichText parser for cell text input 
 
 # Legend
 `* The current v2.x library is meant as 'Monolith'`
