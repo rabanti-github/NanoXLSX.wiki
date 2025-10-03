@@ -14,6 +14,7 @@
 ## Mandatory
 ### Core / Shared
 - Data validation (on cells)
+- Introduction of defined names for workbooks (https://github.com/rabanti-github/NanoXLSX/issues/79)
 
 ### Modules
 #### Formulas
@@ -31,8 +32,13 @@
 - Relocate basic styles from monolith* to styling module (essentials package)
 - Introduce Theming (reference to color theme f.e.) &rarr; should probably use an injection function to add XML documents by a module (injection from plug-in module to XlsxWriter in Core package)
 
+#### Security
+- Introduction of contemporary worksheet protection algorithms
+- Introduction of contemporary workbook protection / encryption
+- Deycryption of encrypted workbooks during loading process
+
 #### Misc
-- Support for Workbook streaming (large files) &rarr; https://github.com/rabanti-github/NanoXLSX/issues/38 ([PoC by mla-alm](https://github.com/mla-alm/NanoXLSX/tree/mla-alm/stream))  
+- Support for Workbook streaming (large files) &rarr; https://github.com/rabanti-github/NanoXLSX/issues/38 (<strike>[PoC by mla-alm](https://github.com/mla-alm/NanoXLSX/tree/mla-alm/stream)</strike> -> PoC is gone)  
 
 ## Optional / Requests
 - Cell.Range(startColumn, startRow, endColumn, endRow))
@@ -43,7 +49,12 @@
 - Cell comments
 - Cell auto-fit function (for column width and row height)
 - Worksheet Tab color
-- RichText parser for cell text input 
+- RichText parser for cell text input
+- Cancellation for async operations to prevent OOM (https://github.com/rabanti-github/NanoXLSX/issues/80)
+  - Load
+  - Save
+  - Copy Worksheet
+  - Other
 
 # Legend
 `* The current v2.x library is meant as 'Monolith'`
