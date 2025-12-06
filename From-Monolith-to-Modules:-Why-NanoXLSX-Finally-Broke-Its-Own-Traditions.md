@@ -23,7 +23,7 @@ The problems were clear:
 So, what was the solution?
 Dropping PicoXLSX support, as already done with PicoXLSX4j? Possible — but far too sad.
 No, the answer was obvious: **modularization**! A concept that exists in pretty much every modern ecosystem (Maven artifacts in Java, NuGet packages in .NET, etc.).
-Since NanoXLSX(4j) already contained all the functionality of PicoXLSX(4j), why not split everything into separate modules? And so NanoXLSX v4 was born.
+Since NanoXLSX(4j) already contained all the functionality of PicoXLSX(4j), why not split everything into separate modules? And so NanoXLSX v3 was born.
 The library is now divided into a core, a reader, and a writer component. Even better: PicoXLSX could be renovated within one or two hours using this architecture. It is now essentially NanoXLSX, but only with the core and writer components.
 
 Unit tests for PicoXLSX? No problem — the core and writer tests already cover it. And if the concept proves itself in .NET, the same approach will be brought to Java, reviving PicoXLSX4j as a meta-package, just like the new PicoXLSX.
