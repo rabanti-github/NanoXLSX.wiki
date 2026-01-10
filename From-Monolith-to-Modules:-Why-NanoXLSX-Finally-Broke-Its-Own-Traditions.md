@@ -1,4 +1,4 @@
-Recently, NanoXLSX was released in version 3. And as you may have noticed, it is now a meta-package that relies on several dependencies.
+Recently, NanoXLSX was released in version 3 (or as release candidates, respectively). And as you may have noticed, it is now a meta-package that relies on several dependencies.
 Wait, what?! Wasn’t there once a proud “No dependencies” statement… later softened to “Minimum dependencies”… and now it’s full of them?
 But hold on! There _is_ a reason for all of this. Let me tell you the story of NanoXLSX and PicoXLSX.
 
