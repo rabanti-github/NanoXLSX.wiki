@@ -11,7 +11,7 @@ NanoXLSX is a small .NET library written in C#, to create and read Microsoft Exc
  
 :page_facing_up: See the **[Change Log](https://github.com/rabanti-github/NanoXLSX/blob/master/Changelog.md)** for recent updates.
 
-# :package: Modules
+# Modules
 
 NanoXLSX v3 is split into modular NuGet packages:
 
