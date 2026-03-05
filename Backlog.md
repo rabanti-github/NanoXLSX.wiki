@@ -22,15 +22,15 @@
 - Introduction of a formula extension (essentials package) adapted to the AddFormula function with all known Excel formulas &rarr; Should solve: https://github.com/rabanti-github/NanoXLSX/issues/27
 
 #### Formatting & Data
-- Cell inline formatting
+<strik>- Cell inline formatting</strike>
 - Data validation
 - Conditional formatting
 - Introduction of a format builder extension, that covers all possible formatting values (e.g. Asian date/time formats or currencies)
 
 #### Styles
-- Replacement of number and string values in style components to enums according to specs
+<strike>- Replacement of number and string values in style components to enums according to specs</strke>
 - Relocate basic styles from monolith* to styling module (essentials package)
-- Introduce Theming (reference to color theme f.e.) &rarr; should probably use an injection function to add XML documents by a module (injection from plug-in module to XlsxWriter in Core package)
+<strike>- Introduce Theming (reference to color theme f.e.) &rarr; should probably use an injection function to add XML documents by a module (injection from plug-in module to XlsxWriter in Core package)</strike>
 
 #### Security
 - Introduction of contemporary worksheet protection algorithms
