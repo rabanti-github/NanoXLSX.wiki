@@ -41,7 +41,7 @@
 - Support for Workbook streaming (large files) &rarr; https://github.com/rabanti-github/NanoXLSX/issues/38 (<strike>[PoC by mla-alm](https://github.com/mla-alm/NanoXLSX/tree/mla-alm/stream)</strike> -> PoC is gone)  
 
 ## Optional / Requests
-- Cell.Range(startColumn, startRow, endColumn, endRow))
+<strik>- Cell.Range(startColumn, startRow, endColumn, endRow))</strik>
 - Workbooks.Add("name") which return a new workbook
 - Worksheets.Exists(string WorksheetName)
 - Convenience function for freezing the first row/column/both
