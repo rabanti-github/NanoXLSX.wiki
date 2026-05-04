@@ -14,7 +14,7 @@ NanoXLSX is a small .NET library written in C#, to create and read Microsoft Exc
 
 :page_facing_up: See the **[Change Log](https://github.com/rabanti-github/NanoXLSX/blob/master/Changelog.md)** for recent updates.
 
-## :package: Modules
+## Modules
 
 NanoXLSX v3 is split into modular NuGet packages:
 
@@ -30,7 +30,7 @@ NanoXLSX v3 is split into modular NuGet packages:
 
 For advanced scenarios, you can install only the specific packages you need (e.g. `NanoXLSX.Core` + `NanoXLSX.Writer` for write-only applications).
 
-## :sparkles: What's new in version 3.x
+## What's new in version 3.x
 
 NanoXLSX v3 is a major release with significant architectural changes:
 
@@ -44,7 +44,7 @@ NanoXLSX v3 is a major release with significant architectural changes:
 
 :warning: **Breaking changes from v2.x** - There are breaking changes between NanoXLSX v2.6.7 and v3.0.0, mostly related to namespace changes and renamed enum values. See the **[Migration Guide](MigrationGuide.md)** for detailed upgrade instructions.
 
-## :world_map: Roadmap
+## Roadmap
 
 NanoXLSX v3.x is planned as the **long-term supported version**. Possible future enhancements include:
 
@@ -56,7 +56,7 @@ NanoXLSX v3.x is planned as the **long-term supported version**. Possible future
 * :framed_picture: Embedded images and charts
 * :rocket: Performance optimizations
 
-## :book: Reader Support
+## Reader Support
 
 The reader of NanoXLSX follows the principle of "What You Can Write Is What You Can Read". Therefore, all information about workbooks, worksheets, cells and styles that can be written into an XLSX file by NanoXLSX, can also be read by it.
 There are some limitations:
@@ -68,7 +68,7 @@ There are some limitations:
 * No support of other objects than spreadsheet data at the moment
 * Due to the potential high complexity, custom number format codes are currently not automatically escaped on writing or un-escaped on reading
 
-## :gear: Requirements
+## Requirements
 
 NanoXLSX is originally based on PicoXLSX. However, NanoXLSX is now in the development lead, whereas PicoXLSX is a subset of it. The library is currently on compatibility level with .NET version 4.5 and .NET Standard 2.0. Newer versions should of course work as well. Older versions, like .NET 3.5 have only limited support, since newer language features were used.
 
@@ -86,7 +86,7 @@ The NuGet package **does not require dependencies**
 
 The Test project and GitHub Actions may also require dependencies like unit testing frameworks or workflow steps. However, **none of these dependencies are essential to build the library**. They are just utilities. The test dependencies ensure efficient unit testing and code coverage. The GitHub Actions dependencies are used for the automatization of releases and API documentation
 
-## :inbox_tray: Installation
+## Installation
 
 ### Using NuGet (recommended)
 
@@ -104,7 +104,7 @@ dotnet add package NanoXLSX
 
 :information_source: **Note**: Other methods like adding DLLs or source files directly into your project are technically still possible, but **not recommended** anymore. Use dependency management, whenever possible
 
-## :bulb: Usage
+## Usage
 
 ### Quick Start (shortened syntax)
 
@@ -141,7 +141,7 @@ dotnet add package NanoXLSX
  }
 ```
 
-## :link: Further References
+## Further References
 
 See the full **API-Documentation** at: [https://rabanti-github.github.io/NanoXLSX/](https://rabanti-github.github.io/NanoXLSX/).
 
