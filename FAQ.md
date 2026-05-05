@@ -5,10 +5,10 @@
 **A:** The main purpose of NanoXLSX is to export data from your application to Excel files or to read basic data from an Excel file. Spreadsheet exports are often a requirement in many applications. But plain text or CSV cannot carry formatting, formulas or more than one worksheet. The library provides an easy data export. When it comes to imports, NanoXLSX provides an easy way of reading spreadsheet data from a Excel file without the necessity of converting the file to CSV or other text formats.<br>
 
 **Q:** Is there more documentation than the Wiki and the Readme?<br>
-**A:** Please see the full <b>API-Documentation</b> at: [https://rabanti-github.github.io/NanoXLSX/](https://rabanti-github.github.io/NanoXLSX/) for more details. You may also find many hints in the unit test project.<br>
+**A:** Please see the full <b>API-Documentation</b> at: [https://rabanti-github.github.io/NanoXLSX/](https://rabanti-github.github.io/NanoXLSX/) for more details. You may also find many hints in the unit test projects or in the [Demo repository](https://github.com/rabanti-github/NanoXLSX.Demo).<br>
 
 **Q:** Why should anyone use this library? Excel over Interop is not that hard and other libraries are also out there.<br>
-**A:** This library was created to provide mainly an exporter and basic reader for portable programs. These programs should also work if there is no Excel installed or only an outdated version of Office (e.g., industrial terminals, test VMs, thin clients). In this case, Interop is unreliable or does not work at all. Other powerful libraries exist, yes. The benefits of NanoXLSX are the low requirements and the easy usage (see demo programs). Plus, it is possible to compile the library into your application if you use the source files. No additional DLLs/assemblies or 3rd party libraries are required to run NanoXLSX, except some extremely common dependencies. Although there are other libraries with a small footprint as well, NanoXLSX provides a big variety of functions like styling, worksheet protection, meta data , formula support or retrieval of existing XLSX files, and does not require the OOXML SDK.
+**A:** This library was created to provide mainly an exporter and basic reader for portable programs. These programs should also work if there is no Excel installed or only an outdated version of Office (e.g., industrial terminals, test VMs, thin clients). In this case, Interop is unreliable or does not work at all. Other powerful libraries exist, yes. The benefits of NanoXLSX are the low requirements and the easy usage (see demo programs). No additional DLLs/assemblies or 3rd party libraries are required to run NanoXLSX, except some extremely common dependencies. Although there are other libraries with a small footprint as well, NanoXLSX provides a big variety of functions like styling, worksheet protection, meta data , formula support or retrieval of existing XLSX files, and does not require the OOXML SDK.
 
 **Q:** Why 'Nano'?<br>
 **A:** NanoXLSX is designed as very small library. There are also currently some limitations like the lack of diagrams or no support of macros. It is intended as a library as small and simple as possible. Of course, the library increased its footprint over the years, but the modularization, introduced in v3.0.0 helped a lot to keep track of the library.<br>
@@ -53,7 +53,7 @@
 **A:** Formulas are retrieved as plain text. If, for instance, a formula points to the cell A1, the cell value of this formula will be simply a string “A1”. The leading equal sign is omitted.
 
 **Q:** What is the easiest way to use NanoXLSX?<br>
-**A:** The easiest way is to use NuGet. Simply add NanoXLSX (meta package) as dependency to your project. <br>
+**A:** The easiest way is to use NuGet. Simply add `NanoXLSX` (meta package) as dependency to your project. <br>
 
 **Q:** I try to open the Solution in Visual Studio. But I get only the message that the project was created with a newer version of the IDE. What can be done?<br>
 **A:** NanoXLSX was originally created with Visual Studio 2017 and is currently maintained on version 2022. If you use 2015 or an older version you can create a new solution in your IDE and copy just the .CS files from the NanoXLSX solution into the new project. As long as the .NET version is sufficient to compile NanoXLSX, your newly created solution should work.
