@@ -5,7 +5,7 @@
 - <strike>Definition of plugin structure (preparation of  modularization)</strike>
 
 ## Optional
-- <strike>Migration from Sandcastle to Doxygen or similar, to enable GitHub Actions for documentation generation</strike> (solved by a GitHub Action)
+- <strike>Migration from Sandcastle to Doxygen or similar, to enable GitHub Actions for documentation generation</strike> --> Migrated to Doxygen (simplified API doc generation / deployment)
 
 # V3.x
 ## Mandatory
