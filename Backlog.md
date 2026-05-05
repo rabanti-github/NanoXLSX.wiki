@@ -1,14 +1,11 @@
 # V2.x
-## Mandatory
-- Bug fixes
-- Backports to PicoXLSX and NanoXLSX4j
-- Definition of plugin structure (preparation of  modularization)
+## Mandatory -> V2 has reached end of life
+- <strike>Bug fixes</strike>
+- <strike>Backports to PicoXLSX and NanoXLSX4j</strike>
+- <strike>Definition of plugin structure (preparation of  modularization)</strike>
 
 ## Optional
 - <strike>Migration from Sandcastle to Doxygen or similar, to enable GitHub Actions for documentation generation</strike> (solved by a GitHub Action)
-- Automatization of release process by GitHub Actions
-  * Compilation and deployment of release
-  * Deployment of NuGet package
 
 # V3.x
 ## Mandatory
@@ -22,7 +19,7 @@
 - Introduction of a formula extension (essentials package) adapted to the AddFormula function with all known Excel formulas &rarr; Should solve: https://github.com/rabanti-github/NanoXLSX/issues/27
 
 #### Formatting & Data
-<strik>- Cell inline formatting</strike>
+- <strike>Cell inline formatting</strike>
 - Data validation
 - Conditional formatting
 - Introduction of a format builder extension, that covers all possible formatting values (e.g. Asian date/time formats or currencies)
@@ -42,7 +39,10 @@
 
 ## Optional / Requests
 
-<strike>- Cell.Range(startColumn, startRow, endColumn, endRow))</strike>
+- Automatization of release process by GitHub Actions
+  * Compilation and deployment of release
+  * Deployment of NuGet package
+- <strike>Cell.Range(startColumn, startRow, endColumn, endRow))</strike>
 - Workbooks.Add("name") which return a new workbook
 - Worksheets.Exists(string WorksheetName)
 - Convenience function for freezing the first row/column/both
@@ -51,6 +51,7 @@
 - Cell auto-fit function (for column width and row height)
 - Worksheet Tab color
 - RichText parser for cell text input
+- Writer / Reader performance improvements --> Partially realized with v3.1.0
 - Cancellation for async operations to prevent OOM (https://github.com/rabanti-github/NanoXLSX/issues/80)
   - Load
   - Save
@@ -58,4 +59,4 @@
   - Other
 
 # Legend
-`* The current v2.x library is meant as 'Monolith'`
+`* The outdated v2.x library is meant as 'Monolith'`
