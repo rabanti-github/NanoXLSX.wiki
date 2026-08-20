@@ -11,7 +11,7 @@
 ## Mandatory
 ### Core / Shared
 - Data validation (on cells)
-- Introduction of defined names for workbooks (https://github.com/rabanti-github/NanoXLSX/issues/79)
+- <strike>Introduction of defined names for workbooks (https://github.com/rabanti-github/NanoXLSX/issues/79)</strike>
 
 ### Modules
 #### Formulas
